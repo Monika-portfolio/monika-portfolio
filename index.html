@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monika Pant — Digital Marketing Portfolio</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --border: #e2e8f0;
+      --green: #15803d;
+      --green-soft: #f0fdf4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 0 36px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 2.2rem; margin-bottom: 6px; letter-spacing: -0.02em; }
+    .subtitle { font-size: 1.05rem; color: var(--muted); margin-bottom: 16px; }
+    .summary { max-width: 720px; color: #334155; margin-bottom: 20px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .btn:hover { background: #1d4ed8; }
+    .btn-outline {
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-outline:hover { background: #f1f5f9; }
+    section { padding: 36px 0; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 1.45rem; margin-bottom: 18px; }
+    h3 { font-size: 1.1rem; margin-bottom: 6px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .metric {
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--green);
+      margin: 4px 0;
+    }
+    .metric-label { font-size: 0.88rem; color: var(--muted); }
+    .pill {
+      display: inline-block;
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 6px;
+      margin-top: 8px;
+    }
+    .proof-box {
+      margin-top: 14px;
+      border: 1px dashed #cbd5e1;
+      border-radius: 8px;
+      padding: 10px;
+      background: #f8fafc;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .proof-box img {
+      max-width: 100%;
+      border-radius: 6px;
+      display: block;
+      margin: 0 auto;
+    }
+    ul { padding-left: 18px; margin-top: 8px; color: #334155; }
+    li { margin-bottom: 6px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .tag {
+      background: #f1f5f9;
+      color: #334155;
+      padding: 5px 11px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    footer {
+      text-align: center;
+      padding: 28px 0 40px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="badge">Digital Marketing Executive | SEO, E-commerce & Analytics</div>
+      <h1>Monika Pant</h1>
+      <p class="subtitle">Delhi, India · 2 Years of Hands-on Experience</p>
+      <p class="summary">
+        Digital Marketing Executive experienced in SEO, e-commerce catalogue management, Google & Meta Ads,
+        and performance tracking using GA4 and Google Search Console. Focused on clean execution and measurable growth.
+      </p>
+      <div class="actions">
+        <a class="btn" href="mailto:moniikapant@gmail.com">Email Me</a>
+        <a class="btn btn-outline" href="https://linkedin.com/in/monika-pant156" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Key Verified Results -->
+    <section>
+      <h2>DavaiAdda — Key Results</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Google Search Console</h3>
+          <div class="metric">+55% Clicks</div>
+          <div class="metric-label">Impressions +69% · Avg. Position: 25.3 → 22.1</div>
+          <div class="pill">1 Oct – 30 Dec vs 1 Jul – 30 Sep 2026</div>
+          <div class="proof-box">
+            <img src="images/gsc.png" alt="DavaiAdda Search Console Performance" onerror="this.style.display='none'; this.parentElement.innerHTML='Upload screenshot as: <b>images/gsc.png</b>';" />
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>GA4 (All Channels)</h3>
+          <div class="metric">+49% Sessions</div>
+          <div class="metric-label">Engaged Sessions: +77%</div>
+          <div class="pill">27 Sep – 26 Dec vs 28 Jun – 26 Sep 2026</div>
+          <div class="proof-box">
+            <img src="images/ga4.png" alt="DavaiAdda GA4 Traffic Acquisition" onerror="this.style.display='none'; this.parentElement.innerHTML='Upload screenshot as: <b>images/ga4.png</b>';" />
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>SmartBiz Store Orders</h3>
+          <div class="metric">+59% Orders</div>
+          <div class="metric-label">Orders placed growth vs previous period</div>
+          <div class="pill">27 Sep – 29 Dec 2026</div>
+          <div class="proof-box">
+            <img src="images/smartbiz.png" alt="DavaiAdda SmartBiz Orders Trend" onerror="this.style.display='none'; this.parentElement.innerHTML='Upload screenshot as: <b>images/smartbiz.png</b>';" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Paid Ads & Video -->
+    <section>
+      <h2>Other Verified Results</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Meta Ads</h3>
+          <div class="metric">4.99 ROAS</div>
+          <div class="metric-label">Performance campaign ROAS</div>
+          <div class="proof-box">
+            <img src="images/meta-roas.png" alt="Meta Ads ROAS" onerror="this.style.display='none'; this.parentElement.innerHTML='Upload screenshot as: <b>images/meta-roas.png</b>';" />
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>YouTube — Janaushadhi</h3>
+          <div class="metric">114K Views</div>
+          <div class="metric-label">467 Subscribers gained</div>
+          <div class="proof-box">
+            <img src="images/youtube.png" alt="YouTube Analytics" onerror="this.style.display='none'; this.parentElement.innerHTML='Upload screenshot as: <b>images/youtube.png</b>';" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section>
+      <h2>Work Experience</h2>
+      <div class="grid" style="grid-template-columns: 1fr;">
+        <div class="card">
+          <h3>Digital Marketing Executive — Davai Adda (Jul 2025 – 10 Jan 2027)</h3>
+          <ul>
+            <li>End-to-end SEO (on-page, off-page, technical, and e-commerce), keyword research, and product-page optimisation.</li>
+            <li>Managed 12,000+ product listings on Amazon SmartBiz CMS.</li>
+            <li>Managed Google Merchant Center product feeds, feed health, and policy approvals.</li>
+            <li>Executed Google Ads, Meta Ads, WhatsApp marketing (Emovur), social media, and Google Business Profile activities.</li>
+            <li>Platforms: Shopify, SmartBiz.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Digital Marketing Intern — DG Royals Pvt. Ltd. (Nov 2024 – May 2025)</h3>
+          <ul>
+            <li>Executed on-page and off-page SEO for location pages, competitor analysis, and SEO audits.</li>
+            <li>Created SEO-optimised web pages, blogs, and articles.</li>
+            <li>Researched social media content and supported promotional content production.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section>
+      <h2>Selected Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Aharsathi</h3>
+          <p class="metric-label">Blogs and on-page SEO optimization using Rank Math, keyword research, and structured content.</p>
+        </div>
+        <div class="card">
+          <h3>Janaushadhi Meds</h3>
+          <p class="metric-label">Built and managed WordPress + WooCommerce store, product catalogue sync with SmartBiz CMS, YouTube product videos, and WhatsApp campaigns (BhashSMS).</p>
+        </div>
+        <div class="card">
+          <h3>Track Next Enterprises</h3>
+          <p class="metric-label">Responsive WordPress website (Divi Builder), Local SEO, and Google Business Profile management.</p>
+        </div>
+        <div class="card">
+          <h3>Gargi Global School</h3>
+          <p class="metric-label">Social media creatives, reels, promotional content, and content calendar planning.</p>
+        </div>
+        <div class="card">
+          <h3>HABLO Institute</h3>
+          <p class="metric-label">SEO-friendly website pages, blog content, and keyword research.</p>
+        </div>
+        <div class="card">
+          <h3>OneVriksh Study</h3>
+          <p class="metric-label">Presentations, social media creatives, and digital branding support.</p>
+        </div>
+        <div class="card">
+          <h3>WebTakers IT</h3>
+          <p class="metric-label">SEO-optimised service pages, blog content, and on-page SEO.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools Used (From PDF Tools Page) -->
+    <section>
+      <h2>Tools Used</h2>
+      <div class="card">
+        <div class="tags">
+          <span class="tag">Google Search Console</span>
+          <span class="tag">SEMrush</span>
+          <span class="tag">Ahrefs</span>
+          <span class="tag">Google Merchant Center</span>
+          <span class="tag">Rank Math</span>
+          <span class="tag">Meta</span>
+          <span class="tag">Divi</span>
+          <span class="tag">Ubersuggest</span>
+          <span class="tag">Grammarly</span>
+          <span class="tag">Claude</span>
+          <span class="tag">Gemini</span>
+          <span class="tag">ChatGPT</span>
+          <span class="tag">Google Studio</span>
+          <span class="tag">Google Trends</span>
+          <span class="tag">Google Ads</span>
+          <span class="tag">Moz</span>
+          <span class="tag">MozBar</span>
+          <span class="tag">Canva</span>
+          <span class="tag">WordPress</span>
+          <span class="tag">SmartBiz by Amazon</span>
+          <span class="tag">Google Analytics</span>
+          <span class="tag">Google My Business</span>
+          <span class="tag">Google Tag Manager</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section style="border-bottom: none;">
+      <h2>Education & Certifications</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Education</h3>
+          <ul>
+            <li>B.A. (Hons.) English — Delhi University, CDOE (2024 – Present)</li>
+            <li>Data Analytics Course — DUCAT Institute (Aug 2026 – Present)</li>
+            <li>Digital Marketing Master Programme — DG Royals (Jul 2024 – Jan 2025)</li>
+            <li>ADCA — Fire Multimedia (2022 – 2024)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Certifications</h3>
+          <ul>
+            <li>Google Analytics Certification</li>
+            <li>Google Ads Search Certification</li>
+            <li>Digital Marketing Master Programme — DG Royals</li>
+            <li>Digital Marketing Internship Certificate — DG Royals Pvt. Ltd.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Monika Pant · Contact: <a href="mailto:moniikapant@gmail.com">moniikapant@gmail.com</a>
+    </div>
+  </footer>
+
+</body>
+</html>
